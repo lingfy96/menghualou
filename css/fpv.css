@@ -789,3 +789,91 @@
 .view-layer:not(.active) * {
   pointer-events: none !important;
 }
+
+
+/* ================= v55 柜台视觉升格：左上无框竖排宋画题跋 + 客官档案归位点单卷轴 ================= */
+.night-tally-chip {
+  left: 12px;
+  top: 14px;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  pointer-events: none;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  transition: opacity 220ms ease;
+}
+.night-tally-chip.is-zero {
+  opacity: 0.62;
+}
+#tally-counter-text {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: var(--font-brush), var(--font-serif);
+  font-size: 0.94rem;
+  font-weight: 400;
+  letter-spacing: 2.5px;
+  line-height: 1.1;
+  color: rgba(42, 36, 30, 0.88);
+  text-shadow: 0 0 8px rgba(252, 249, 242, 0.96), 0 1px 2px rgba(252, 249, 242, 0.9);
+}
+.tally-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  background: rgba(176, 54, 42, 0.88);
+  color: #fff9f0;
+  border: 1px solid rgba(255, 244, 228, 0.72);
+  font-size: 0.68rem;
+  box-shadow: 0 1px 4px rgba(84, 24, 18, 0.22);
+}
+
+/* 客官档案归位至点单卷轴名号旁（大拇指黄金热区 + 格式塔成组） */
+.guest-profile-btn {
+  position: relative;
+  left: auto;
+  top: auto;
+  z-index: 2;
+  min-width: auto;
+  min-height: 24px;
+  padding: 2px 8px 2px 4px;
+  gap: 4px;
+  border-radius: 999px;
+  border: 1px solid rgba(58, 117, 104, 0.36);
+  background: rgba(236, 249, 245, 0.82);
+  box-shadow: none;
+  color: #1e4d42;
+}
+.guest-profile-seal {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: rgba(46, 126, 106, 0.92);
+  font-size: 0.66rem;
+}
+.guest-profile-text {
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #1e4d42;
+}
+.guest-profile-btn:hover,
+.guest-profile-btn:focus-visible {
+  border-color: rgba(46, 126, 106, 0.72);
+  background: rgba(244, 253, 250, 0.98);
+}
+
+/* 左上角净空后，结算条与轻提示回归顶部舒适位置 */
+.settlement-panel {
+  top: 14px;
+}
+.journal-toast {
+  top: 14px;
+}
+.journal-toast.below-settlement {
+  top: 92px;
+}

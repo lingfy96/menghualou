@@ -546,7 +546,14 @@ export function renderHUD() {
   wenxinBox.classList.toggle('is-good', state.wenxin >= 15);
 
   const tallyStr = `今夜 +${state.dayEarnedSilver}两 · ${state.dayServedCount}位`;
-  if (dom.tallyCounterText) dom.tallyCounterText.textContent = tallyStr;
+  if (dom.tallyCounterText) {
+    if (hudSnap.tallyStr !== tallyStr) {
+      hudSnap.tallyStr = tallyStr;
+      dom.tallyCounterText.textContent = tallyStr;
+      const chip = dom.tallyCounterText.parentElement;
+      if (chip) chip.classList.toggle('is-zero', state.dayEarnedSilver === 0 && state.dayServedCount === 0);
+    }
+  }
 
   if (state.comboCount >= 2) {
     dom.comboPill.classList.add('active');

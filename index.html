@@ -148,10 +148,10 @@
           <img decoding="async" loading="lazy" src="./assets/bg/tavern_hall.webp" alt="梦华楼大堂" class="counter-hall-bg" />
           <div class="counter-warm-overlay"></div>
 
-          <!-- 左上角轻量今夜营收账签（随时可见经营累计正反馈） -->
-          <div class="night-tally-chip" id="counter-night-tally" title="今夜累计营收与招待数">
-            <span class="tally-dot">账</span>
+          <!-- 左上角无框宋画竖排轻墨题跋（纯展示，属于画境） -->
+          <div class="night-tally-chip is-zero" id="counter-night-tally" title="今夜累计营收与招待数">
             <span id="tally-counter-text">今夜 +0两 · 0位</span>
+            <span class="tally-dot" aria-hidden="true">账</span>
           </div>
 
           <!-- v40 雕花木窗出街热区：清透鎏金祥云向右引路（符合推窗出街常识） -->
@@ -164,10 +164,6 @@
 
           <!-- 上半区：100% 留给客官立绘与表情 -->
           <div class="guest-face-stage" id="guest-face-stage">
-            <button type="button" class="guest-profile-btn" id="btn-guest-profile" title="查看客官档案" aria-label="查看客官档案" style="display:none;">
-              <span class="guest-profile-seal" aria-hidden="true">客</span>
-              <span class="guest-profile-text" aria-hidden="true">客官档案</span>
-            </button>
             <div class="guest-actor" id="guest-actor">
               <img loading="lazy" id="guest-portrait-img" src="./assets/portraits/scholar.webp" alt="客官" class="guest-portrait-img" decoding="async" />
             </div>
@@ -185,6 +181,10 @@
                 <div class="speech-meta">
                   <strong id="order-guest-name">落榜书生</strong>
                   <span class="order-badge" id="order-guest-badge">书生</span>
+                  <button type="button" class="guest-profile-btn" id="btn-guest-profile" title="查看客官档案" aria-label="查看客官档案" style="display:none;">
+                    <span class="guest-profile-seal" aria-hidden="true">客</span>
+                    <span class="guest-profile-text" aria-hidden="true">档案</span>
+                  </button>
                   <button type="button" class="riddle-hint-btn" id="btn-riddle-hint" style="display:none;">悄悄询问</button>
                 </div>
                 <p class="order-line" id="order-guest-line">“借酒消愁，劳烦掌柜温一壶清酒。”</p>
