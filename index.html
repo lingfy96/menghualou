@@ -4,16 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>《梦华楼：诗酒商道》· 绢本宣纸典藏版</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="./css/theme.css" />
-  <link rel="stylesheet" href="./css/opening.css" />
-  <link rel="stylesheet" href="./css/fpv.css" />
-  <link rel="stylesheet" href="./css/board.css" />
-  <link rel="stylesheet" href="./css/outdoor.css" />
-  <link rel="stylesheet" href="./css/avg.css" />
+<noscript>
+</noscript>
+  <link rel="preload" as="image" href="./assets/ui/opening_alley_sunlight.webp" fetchpriority="high" />
+  <link rel="stylesheet" href="./css/app.min.css" />
 </head>
 <body>
   <div class="app-frame" id="app-frame">
@@ -83,19 +77,19 @@
 
         <div class="hud-stats-inline">
           <div class="stat-item silver" id="hud-stat-silver-box" title="银两">
-            <img decoding="async" loading="lazy" src="./assets/ui/sycee.webp" alt="银两" class="hud-ico-img" />
+            <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/sycee.webp" alt="银两" class="hud-ico-img" />
             <span class="stat-lbl">银</span>
             <strong id="stat-silver">50</strong>
             <span class="hud-delta-pop" id="pop-silver"></span>
           </div>
           <div class="stat-item rep" id="hud-stat-rep-box" title="商誉">
-            <img decoding="async" loading="lazy" src="./assets/ui/seal.webp" alt="商誉" class="hud-ico-img" />
+            <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/seal.webp" alt="商誉" class="hud-ico-img" />
             <span class="stat-lbl">誉</span>
             <strong id="stat-rep">100</strong>
             <span class="hud-delta-pop" id="pop-rep"></span>
           </div>
           <div class="stat-item wenxin" id="hud-stat-wenxin-box" title="文心">
-            <img decoding="async" loading="lazy" src="./assets/ui/scroll.webp" alt="文心" class="hud-ico-img" />
+            <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/scroll.webp" alt="文心" class="hud-ico-img" />
             <span class="stat-lbl">文</span>
             <strong id="stat-wenxin">0</strong>
             <span class="hud-delta-pop" id="pop-wenxin"></span>
@@ -145,7 +139,7 @@
 
         <!-- 视角 A：前厅柜台 -->
         <section class="view-layer counter-view active" id="counter-view" aria-label="前厅柜台视角">
-          <img decoding="async" loading="lazy" src="./assets/bg/tavern_hall.webp" alt="梦华楼大堂" class="counter-hall-bg" />
+          <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/bg/tavern_hall.webp" alt="梦华楼大堂" class="counter-hall-bg" />
           <div class="counter-warm-overlay"></div>
 
           <!-- 左上角无框宋画竖排轻墨题跋（纯展示，属于画境） -->
@@ -157,7 +151,7 @@
           <!-- v40 雕花木窗出街热区：清透鎏金祥云向右引路（符合推窗出街常识） -->
           <button type="button" class="window-outing-tag" id="btn-go-outdoor" title="推窗出街逛御街" aria-label="推窗出街逛御街">
             <span class="cloud-nav-chip is-out" aria-hidden="true">
-              <img loading="lazy" class="cloud-nav-img" src="./assets/ui/cloud_nav_guide.webp" alt="" decoding="async" />
+              <img loading="lazy" class="cloud-nav-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/cloud_nav_guide.webp" alt="" decoding="async" />
               <span class="cloud-nav-label">出街</span>
             </span>
           </button>
@@ -165,7 +159,7 @@
           <!-- 上半区：100% 留给客官立绘与表情 -->
           <div class="guest-face-stage" id="guest-face-stage">
             <div class="guest-actor" id="guest-actor">
-              <img loading="lazy" id="guest-portrait-img" src="./assets/portraits/scholar.webp" alt="客官" class="guest-portrait-img" decoding="async" />
+              <img loading="lazy" id="guest-portrait-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/portraits/scholar.webp" alt="客官" class="guest-portrait-img" decoding="async" />
             </div>
 
             <div class="counter-fx-layer" id="counter-fx-layer"></div>
@@ -191,7 +185,7 @@
               </div>
 
               <div class="order-dish-row" id="order-dish-row">
-                <img decoding="async" loading="lazy" id="order-dish-img" src="./assets/dishes/wine.webp" alt="点单菜品" class="order-dish-thumb" />
+                <img decoding="async" loading="lazy" id="order-dish-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/dishes/wine.webp" alt="点单菜品" class="order-dish-thumb" />
                 <div class="order-dish-meta">
                   <strong id="order-dish-name">温酒</strong>
                   <div class="order-yield-line">
@@ -230,19 +224,19 @@
           <!-- 底部：4 菜宣纸无框案头条 -->
           <nav class="bottom-dish-shelf" aria-label="手作菜品选择">
             <button type="button" class="shelf-dish-btn pick-dish-mini" data-pick="wine">
-              <img decoding="async" loading="lazy" src="./assets/dishes/wine.webp" alt="温酒" />
+              <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/dishes/wine.webp" alt="温酒" />
               <span>温酒</span>
             </button>
             <button type="button" class="shelf-dish-btn pick-dish-mini" data-pick="meat">
-              <img decoding="async" loading="lazy" src="./assets/dishes/meat.webp" alt="炙羊肉" />
+              <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/dishes/meat.webp" alt="炙羊肉" />
               <span>炙羊肉</span>
             </button>
             <button type="button" class="shelf-dish-btn pick-dish-mini" data-pick="plum_wine">
-              <img decoding="async" loading="lazy" src="./assets/dishes/plum_wine.webp" alt="青梅酿" />
+              <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/dishes/plum_wine.webp" alt="青梅酿" />
               <span>青梅酿</span>
             </button>
             <button type="button" class="shelf-dish-btn pick-dish-mini" data-pick="osmanthus_cake">
-              <img decoding="async" loading="lazy" src="./assets/dishes/osmanthus_cake.webp" alt="桂花糕" />
+              <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/dishes/osmanthus_cake.webp" alt="桂花糕" />
               <span>桂花糕</span>
             </button>
           </nav>
@@ -263,7 +257,7 @@
           <div class="board-semantic-steps" id="board-semantic-steps" role="list" aria-label="制作进度"></div>
 
           <div class="board-stage" id="board-stage">
-            <img decoding="async" loading="lazy" src="./assets/bg/cooking_board.webp" alt="俯视水彩木案板" class="board-bg-img" />
+            <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/bg/cooking_board.webp" alt="俯视水彩木案板" class="board-bg-img" />
             <div class="board-lighting-focus" aria-hidden="true"></div>
             <canvas id="board-canvas"></canvas>
 
@@ -288,10 +282,10 @@
 
         <!-- 视角 C：门外御街（浑然天成：四物件隐形光晕热区 + 画上书法地名 + 极简贴底状态条） -->
         <section class="view-layer outdoor-view" id="outdoor-view" aria-label="门外御街探索视角">
-          <img decoding="async" loading="lazy" src="./assets/bg/outdoor_street_v2_mobile.webp" alt="梦华楼门外碧蓝运河御街" class="outdoor-bg-img outdoor-bg-mobile is-day" />
-          <img decoding="async" loading="lazy" src="./assets/bg/outdoor_street_v2_night_mobile.webp" alt="梦华楼门外深夜运河御街" class="outdoor-bg-img outdoor-bg-mobile is-night" />
-          <img decoding="async" loading="lazy" src="./assets/bg/outdoor_street_v2.webp" alt="梦华楼门外碧蓝运河御街" class="outdoor-bg-img outdoor-bg-desktop is-day" />
-          <img decoding="async" loading="lazy" src="./assets/bg/outdoor_street_v2_night.webp" alt="梦华楼门外深夜运河御街" class="outdoor-bg-img outdoor-bg-desktop is-night" />
+          <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/bg/outdoor_street_v2_mobile.webp" alt="梦华楼门外碧蓝运河御街" class="outdoor-bg-img outdoor-bg-mobile is-day" />
+          <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/bg/outdoor_street_v2_night_mobile.webp" alt="梦华楼门外深夜运河御街" class="outdoor-bg-img outdoor-bg-mobile is-night" />
+          <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/bg/outdoor_street_v2.webp" alt="梦华楼门外碧蓝运河御街" class="outdoor-bg-img outdoor-bg-desktop is-day" />
+          <img decoding="async" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/bg/outdoor_street_v2_night.webp" alt="梦华楼门外深夜运河御街" class="outdoor-bg-img outdoor-bg-desktop is-night" />
 
           <!-- v36 左上宋刻轻题跋（迷你朱印 + 轻墨地名） -->
           <div class="outdoor-place-ink" aria-label="当前地点：汴梁御街运河">
@@ -308,7 +302,7 @@
           <!-- v40【导航层】推门回店：镜像清透鎏金祥云向左归门引，与店内窗边「乘云出街」双向呼应 -->
           <button type="button" class="art-hotspot art-door" id="hotspot-return" aria-label="推门回店迎客" title="推门回店">
             <span class="cloud-nav-chip is-return" aria-hidden="true">
-              <img loading="lazy" class="cloud-nav-img" src="./assets/ui/cloud_nav_guide.webp" alt="" decoding="async" />
+              <img loading="lazy" class="cloud-nav-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/cloud_nav_guide.webp" alt="" decoding="async" />
               <span class="cloud-nav-label">回店</span>
             </span>
           </button>
@@ -343,7 +337,7 @@
           <!-- v38【随身层】暖蜜珀朱磦藏色线装手账 + 极轻玉白微霜小签（冷暖撞色告别融色与黑胶囊） -->
           <div class="outdoor-memo-dock" id="outdoor-workbench">
             <button type="button" class="memo-book-fab" id="btn-workbench" aria-label="展开今夜备忘手账" aria-expanded="false" aria-controls="workbench-panel">
-              <img loading="lazy" class="memo-book-icon" src="./assets/ui/memo_book_amber_v2.webp" alt="" aria-hidden="true" decoding="async" />
+              <img loading="lazy" class="memo-book-icon" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/memo_book_amber_v2.webp" alt="" aria-hidden="true" decoding="async" />
               <span class="memo-book-badge">
                 <span class="memo-book-label">今夜备忘</span>
                 <span class="memo-dots" aria-hidden="true">
@@ -361,10 +355,10 @@
     <div class="avg-overlay" id="avg-overlay" role="dialog" aria-modal="true" aria-labelledby="avg-speaker-name">
       <div class="avg-backdrop" id="avg-backdrop"></div>
       <div class="avg-petal-layer" id="avg-petal-layer" aria-hidden="true"></div>
-      <img loading="lazy" class="avg-boat-deco" id="avg-boat-deco" src="./assets/ui/boat_plum_deco.webp" alt="" aria-hidden="true" decoding="async" />
+      <img loading="lazy" class="avg-boat-deco" id="avg-boat-deco" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/boat_plum_deco.webp" alt="" aria-hidden="true" decoding="async" />
       <div class="avg-stage" id="avg-stage">
         <div class="avg-portrait-wrap">
-          <img loading="lazy" id="avg-portrait-img" src="./assets/portraits/libai.webp" alt="角色立绘" class="avg-portrait" decoding="async" />
+          <img loading="lazy" id="avg-portrait-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/portraits/libai.webp" alt="角色立绘" class="avg-portrait" decoding="async" />
         </div>
         <div class="avg-bottom-dock">
           <div class="avg-poem-card deckle-card" id="avg-poem-card">
@@ -414,7 +408,7 @@
           <button type="button" class="lantern-hang-btn is-celadon" id="btn-lantern-libai" data-lantern="libai">
             <span class="lantern-cord" aria-hidden="true"></span>
             <span class="lantern-glow-wrap">
-              <img loading="lazy" class="lantern-img" src="./assets/ui/lantern_celadon.webp" alt="诗酒青灯" decoding="async" />
+              <img loading="lazy" class="lantern-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/lantern_celadon.webp" alt="诗酒青灯" decoding="async" />
             </span>
             <span class="lantern-tag-thread" aria-hidden="true"></span>
             <span class="lantern-tag-slip">
@@ -428,7 +422,7 @@
           <button type="button" class="lantern-hang-btn is-coral" id="btn-lantern-wife" data-lantern="wife">
             <span class="lantern-cord" aria-hidden="true"></span>
             <span class="lantern-glow-wrap">
-              <img loading="lazy" class="lantern-img" src="./assets/ui/lantern_coral.webp" alt="解愁暖灯" decoding="async" />
+              <img loading="lazy" class="lantern-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/lantern_coral.webp" alt="解愁暖灯" decoding="async" />
             </span>
             <span class="lantern-tag-thread" aria-hidden="true"></span>
             <span class="lantern-tag-slip">
@@ -442,7 +436,7 @@
           <button type="button" class="lantern-hang-btn is-amber" id="btn-lantern-normal" data-lantern="normal">
             <span class="lantern-cord" aria-hidden="true"></span>
             <span class="lantern-glow-wrap">
-              <img loading="lazy" class="lantern-img" src="./assets/ui/lantern_amber.webp" alt="迎客常灯" decoding="async" />
+              <img loading="lazy" class="lantern-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/lantern_amber.webp" alt="迎客常灯" decoding="async" />
             </span>
             <span class="lantern-tag-thread" aria-hidden="true"></span>
             <span class="lantern-tag-slip">
@@ -489,7 +483,7 @@
       <div class="intel-fan-inner">
         <div class="intel-hero-row">
           <div class="intel-peddler-wrap">
-            <img loading="lazy" class="intel-peddler-img" src="./assets/portraits/peddler_v2.webp" alt="御街货郎" decoding="async" />
+            <img loading="lazy" class="intel-peddler-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/portraits/peddler_v2.webp" alt="御街货郎" decoding="async" />
           </div>
           <div class="intel-speech-col">
             <div class="diegetic-brush-title is-compact" id="intel-fan-title">御街货郎 · 商情采买</div>
@@ -519,7 +513,7 @@
         </div>
 
         <div class="intel-fan-vessel">
-          <img loading="lazy" class="intel-fan-deco" src="./assets/ui/lotus_fan_deco.webp" alt="" aria-hidden="true" decoding="async" />
+          <img loading="lazy" class="intel-fan-deco" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/lotus_fan_deco.webp" alt="" aria-hidden="true" decoding="async" />
           <div class="intel-contracts-grid">
             <button type="button" class="intel-contract-slip" id="btn-intel-hot">
               <span class="contract-seal" id="intel-hot-seal">商情</span>
@@ -661,7 +655,7 @@
           <button type="button" class="scroll-colophon-btn is-compact" id="btn-close-profile"><span class="colophon-label">合卷</span><span class="colophon-seal" aria-hidden="true">合</span></button>
         </div>
         <div class="profile-hero">
-          <img decoding="async" loading="lazy" id="profile-guest-img" src="./assets/portraits/scholar.webp" alt="客官立绘" class="profile-avatar" />
+          <img decoding="async" loading="lazy" id="profile-guest-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/portraits/scholar.webp" alt="客官立绘" class="profile-avatar" />
           <div class="profile-meta">
             <span class="order-badge" id="profile-guest-badge">书生</span>
             <span class="profile-count" id="profile-encounter-count">已相遇 1 次</span>
@@ -677,7 +671,7 @@
       <div class="scroll-rod-frame">
         <div class="scroll-sheet book-sheet">
         <div class="sheet-seal" id="ending-seal">三夜总评</div>
-        <img decoding="async" loading="lazy" id="ending-emblem-img" class="ending-emblem-img" src="./assets/ui/ending_scholar.webp" alt="结局徽章" />
+        <img decoding="async" loading="lazy" id="ending-emblem-img" class="ending-emblem-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/ui/ending_scholar.webp" alt="结局徽章" />
         <h2 class="sheet-title" id="ending-title">《一代儒商》</h2>
         <p class="sheet-review" id="ending-desc"></p>
         <div class="ledger-stats-grid">
@@ -693,6 +687,6 @@
       </div>
     </div>
   </div>
-  <script type="module" src="./js/main.js"></script>
+  <script defer src="./js/app.bundle.js"></script>
 </body>
 </html>
